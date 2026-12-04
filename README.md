@@ -33,7 +33,3 @@ La aplicación permite gestionar solicitudes asociadas a un **Cliente** (`ENT-00
 - **Docente:** Arturo
 - **Variantes asignadas:** R3 / I4
 - **Entrega:** Miércoles 9 de diciembre de 2026, 12:00 hrs
-```eof
- 
-
-I have created a brief `README_TextilSur.md` file summarizing the TextilSur case in the same structure as your reference images, with placeholders ready for your team and course details. Let me know if you want to adjust any section or fill in specific information.
