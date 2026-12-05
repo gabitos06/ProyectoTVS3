@@ -1,4 +1,4 @@
-package duocuc.cl.textilsur;
+package duocuc.cl.textilsur.controller;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
