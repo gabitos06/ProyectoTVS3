@@ -3,9 +3,9 @@ module duocuc.cl.textilsur {
     requires javafx.fxml;
     requires java.sql;
 
-
-    opens duocuc.cl.textilsur to javafx.fxml;
-    exports duocuc.cl.textilsur;
-    exports duocuc.cl.textilsur.controller;
+    opens duocuc.cl.textilsur.app to javafx.fxml;
     opens duocuc.cl.textilsur.controller to javafx.fxml;
+    opens duocuc.cl.textilsur.model to javafx.base;
+
+    exports duocuc.cl.textilsur.app;
 }

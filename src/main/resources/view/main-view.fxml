@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="600.0" prefWidth="900.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="duocuc.cl.textilsur.controller.MainController">
+
+    <top>
+        <VBox styleClass="header-panel" spacing="4">
+            <Label text="TextilSur — Gestión de Solicitudes" styleClass="titulo-principal"/>
+            <Label text="Taller de Personalización Textil (Bordado y Estampado)" styleClass="subtitulo"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="12" styleClass="card-panel">
+            <BorderPane.margin>
+                <Insets top="14" right="14" bottom="14" left="14"/>
+            </BorderPane.margin>
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Buscar:" styleClass="seccion-titulo"/>
+                <TextField fx:id="txtBuscar" promptText="Filtrar por código (TEX-0001) o nombre de cliente..." HBox.hgrow="ALWAYS"/>
+                <Button text="Limpiar" onAction="#handleLimpiarBusqueda" styleClass="btn-secundario"/>
+                <Separator orientation="VERTICAL"/>
+                <Button text="+ Nueva Solicitud" onAction="#handleNuevaSolicitud" styleClass="btn-primario"/>
+                <Button text="Editar" onAction="#handleEditarSolicitud" styleClass="btn-secundario"/>
+                <Button text="Eliminar" onAction="#handleEliminarSolicitud" styleClass="btn-peligro"/>
+            </HBox>
+
+            <TableView fx:id="tablaOrdenes" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colCodigo" text="Código" prefWidth="110"/>
+                    <TableColumn fx:id="colTipo" text="Tipo" prefWidth="120"/>
+                    <TableColumn fx:id="colCliente" text="Cliente / Entidad" prefWidth="280"/>
+                    <TableColumn fx:id="colEstado" text="Estado" prefWidth="140"/>
+                    <TableColumn fx:id="colValor" text="Valor Calculado" prefWidth="160"/>
+                </columns>
+                <placeholder>
+                    <Label text="No hay solicitudes registradas que coincidan con el criterio."/>
+                </placeholder>
+            </TableView>
+
+            <HBox spacing="30" alignment="CENTER_RIGHT" styleClass="footer-totales">
+                <HBox spacing="8" alignment="CENTER_LEFT">
+                    <Label text="Cantidad total de solicitudes:" styleClass="label-total"/>
+                    <Label fx:id="lblCantidadTotal" text="0" styleClass="valor-total"/>
+                </HBox>
+                <HBox spacing="8" alignment="CENTER_LEFT">
+                    <Label text="Suma total de valores:" styleClass="label-total"/>
+                    <Label fx:id="lblSumaValores" text="\$0" styleClass="valor-total"/>
+                </HBox>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>
