@@ -151,8 +151,7 @@ public class MainController {
             stage.initModality(Modality.APPLICATION_MODAL);
 
             Scene scene = new Scene(root);
-            // Descomentar al final cuando agregues estilos.css:
-            // scene.getStylesheets().add(getClass().getResource("/duocuc/cl/textilsur/css/estilos.css").toExternalForm());
+            scene.getStylesheets().add(getClass().getResource("/duocuc/cl/textilsur/css/estilos.css").toExternalForm());
             stage.setScene(scene);
             stage.setResizable(false);
             stage.showAndWait();

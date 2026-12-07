@@ -16,8 +16,7 @@ public class TextilSurApp extends Application {
         Parent root = loader.load();
 
         Scene scene = new Scene(root);
-        // Descomentar al final cuando agregues estilos.css:
-        // scene.getStylesheets().add(getClass().getResource("/duocuc/cl/textilsur/css/estilos.css").toExternalForm());
+        scene.getStylesheets().add(getClass().getResource("/duocuc/cl/textilsur/css/estilos.css").toExternalForm());
 
         stage.setTitle("TextilSur — Sistema de Gestión Textil");
         stage.setScene(scene);
