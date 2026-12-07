@@ -67,7 +67,7 @@ public class TextilRepository {
         // 3. Si el cliente es nuevo, validar que no exista su código y registrarlo primero
         if (esClienteNuevo) {
             Cliente cliente = nuevaOrden.getCliente();
-            if (clienteDAO.buscarPorCodigo(cliente.getCodigo()) != null) {
+            if (clienteDAO.buscarPorCodigo(cliente.getCodigo()).isPresent()){
                 throw new ValidacionNegocioException("Ya existe un cliente registrado con el código " + cliente.getCodigo() + ".");
             }
             clienteDAO.insertar(cliente);
